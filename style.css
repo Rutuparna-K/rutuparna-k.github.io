@@ -205,3 +205,8 @@ body.no-panel .layout { grid-template-columns: minmax(0, 1fr); gap: 0; }
   body:not(.has-profile) .profile-inner { display: none; }
   body:not(.has-profile) .profile { min-height: 0; }
 }
+
+/* CV download */
+.cv-download { display: inline-block; padding: 0.7rem 1.4rem; background: var(--burgundy); color: #fff; border-radius: 999px; text-decoration: none; font-weight: 600; }
+.cv-download:hover { background: var(--burgundy-dark, #360d17); color: #fff; }
+.cv-note { color: var(--muted); margin-top: 1.5rem; }
