@@ -48,13 +48,15 @@ a:focus-visible { outline: 2px solid var(--ochre); outline-offset: 3px; border-r
 .p-links a { display: flex; align-items: center; gap: 0.65rem; text-decoration: none; color: var(--ink); font-size: 0.95rem; }
 .p-links a:hover { color: var(--burgundy); }
 .ico { width: 28px; height: 28px; flex: none; border-radius: 50%; background: var(--ochre-soft); color: #6b4e07; font-size: 0.72rem; font-weight: 600; display: grid; place-items: center; }
-.p-cv { display: inline-block; padding: 0.45rem 1rem; border: 1px solid var(--burgundy); border-radius: 999px; text-decoration: none; font-size: 0.92rem; }
-.p-cv:hover { background: var(--burgundy); color: #fff; }
+.p-cv { display: inline-block; padding: 0.55rem 1.15rem; background: var(--burgundy); color: #fff; border: 1px solid var(--burgundy); border-radius: 999px; text-decoration: none; font-size: 0.95rem; font-weight: 600; }
+.p-cv:hover { background: var(--burgundy-dark); color: #fff; }
 
 /* Main content */
 .content { padding: 2.75rem 0 4rem; min-width: 0; }
 .content > h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(2.1rem, 4.5vw, 2.9rem); line-height: 1.1; margin: 0 0 1rem; }
 .lede { font-family: var(--serif); font-size: 1.22rem; max-width: 36em; margin: 0 0 2.5rem; }
+.headline { color: var(--muted); font-size: 1.02rem; line-height: 1.5; max-width: 44em; margin: 0 0 1.75rem; }
+.headline strong { color: var(--burgundy); font-weight: 600; }
 .bio { font-family: var(--serif); font-size: 1.25rem; line-height: 1.6; max-width: 36em; }
 .bio p { margin: 0 0 1em; }
 .more { color: var(--muted); }
